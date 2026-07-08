@@ -1,8 +1,6 @@
-# Weather-Data-Pipeline-Project
-A production-style cloud data engineering pipeline that collects weather data from OpenWeather API, processes it using AWS Lambda, stores raw data in Amazon S3 Data Lake, and loads analytics-ready datasets into Snowflake using an event-driven architecture.
-
-
 # 🌦️ Real-Time Weather Data Pipeline using AWS Serverless Architecture & Snowflake
+
+A production-style cloud data engineering pipeline that collects weather data from OpenWeather API, processes it using AWS Lambda, stores raw data in Amazon S3 Data Lake, and loads analytics-ready datasets into Snowflake using an event-driven architecture.
 
 ![AWS](https://img.shields.io/badge/AWS-Cloud-orange)
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
@@ -25,6 +23,8 @@ The architecture demonstrates a complete end-to-end cloud data pipeline:
 
 # 🏗️ Architecture
 
+
+<img src="Docs/Architecture.jpeg" width="900">
 
 OpenWeather API
 |
